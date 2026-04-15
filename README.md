@@ -494,6 +494,9 @@ This project is provided as-is for educational and trading purposes.
 ⚠️ **WARNING**: This bot is for **testnet trading only**. Always test thoroughly before any real money trading. The authors are not responsible for any financial losses. Use at your own risk.
 
 **Binance Futures Testnet**: https://testnet.binancefuture.com
+<img width="1636" height="1010" alt="image" src="https://github.com/user-attachments/assets/3c5c0ec0-3e59-4dc6-9d43-02d6263eca7e" />
+    <img width="1077" height="862" alt="image" src="https://github.com/user-attachments/assets/c1e4d23b-2b6b-48e1-bd48-52c99410494a" />
+<img width="680" height="846" alt="image" src="https://github.com/user-attachments/assets/0e385562-e825-44f0-b977-aa5f713bf8c6" />
 
 ---
 
