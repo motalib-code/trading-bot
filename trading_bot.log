@@ -1,0 +1,63 @@
+2026-04-15 11:20:02 - trading_bot - INFO - ============================================================
+2026-04-15 11:20:02 - trading_bot - INFO - Trading Bot Started
+2026-04-15 11:20:02 - trading_bot - INFO - ============================================================
+2026-04-15 11:20:02 - trading_bot - INFO - API credentials loaded from .env
+2026-04-15 11:20:03 - trading_bot - INFO - Binance Futures client initialized (testnet=True)
+2026-04-15 11:20:03 - trading_bot - INFO - Creating MARKET order - Symbol: BTCUSDT, Side: BUY, Qty: 0.001, Price: None
+2026-04-15 11:20:04 - trading_bot - INFO - Order created successfully - Response: {'orderId': 13036348214, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ8deaa7a82fa3a4407a66d7', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776232203781}
+2026-04-15 11:20:04 - trading_bot - INFO - Order placement completed successfully
+2026-04-15 11:20:04 - trading_bot - INFO - ============================================================
+2026-04-15 11:20:28 - trading_bot - INFO - ============================================================
+2026-04-15 11:20:28 - trading_bot - INFO - Trading Bot Started
+2026-04-15 11:20:28 - trading_bot - INFO - ============================================================
+2026-04-15 11:20:28 - trading_bot - INFO - API credentials loaded from .env
+2026-04-15 11:20:28 - trading_bot - INFO - Binance Futures client initialized (testnet=True)
+2026-04-15 11:20:28 - trading_bot - INFO - Creating LIMIT order - Symbol: ETHUSDT, Side: SELL, Qty: 0.1, Price: 2000.0
+2026-04-15 11:20:29 - trading_bot - ERROR - Binance API Error: 400 - Limit price can't be lower than 2200.67.
+2026-04-15 11:20:29 - trading_bot - ERROR - Failed to place order: APIError(code=-4024): Limit price can't be lower than 2200.67.
+2026-04-15 11:20:29 - trading_bot - ERROR - Order placement failed: Failed to place order: APIError(code=-4024): Limit price can't be lower than 2200.67.
+2026-04-15 11:20:36 - trading_bot - INFO - ============================================================
+2026-04-15 11:20:36 - trading_bot - INFO - Trading Bot Started
+2026-04-15 11:20:36 - trading_bot - INFO - ============================================================
+2026-04-15 11:20:36 - trading_bot - INFO - API credentials loaded from .env
+2026-04-15 11:20:37 - trading_bot - INFO - Binance Futures client initialized (testnet=True)
+2026-04-15 11:20:37 - trading_bot - INFO - Creating LIMIT order - Symbol: ETHUSDT, Side: SELL, Qty: 0.1, Price: 2500.0
+2026-04-15 11:20:37 - trading_bot - INFO - Order created successfully - Response: {'orderId': 8644594829, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJe530167b9c97e83d9873c', 'price': '2500.00', 'avgPrice': '0.00', 'origQty': '0.100', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776232237031}
+2026-04-15 11:20:37 - trading_bot - INFO - Order placement completed successfully
+2026-04-15 11:20:37 - trading_bot - INFO - ============================================================
+2026-04-15 11:21:27 - trading_bot - INFO - ============================================================
+2026-04-15 11:21:27 - trading_bot - INFO - Trading Bot Started
+2026-04-15 11:21:27 - trading_bot - INFO - ============================================================
+2026-04-15 11:21:27 - trading_bot - INFO - API credentials loaded from .env
+2026-04-15 11:21:28 - trading_bot - INFO - Binance Futures client initialized (testnet=True)
+2026-04-15 11:21:28 - trading_bot - INFO - Creating MARKET order - Symbol: BTCUSDT, Side: BUY, Qty: 0.01, Price: None
+2026-04-15 11:21:29 - trading_bot - INFO - Order created successfully - Response: {'orderId': 13036350920, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ49ba350b15b0842330324a', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776232288792}
+2026-04-15 11:21:29 - trading_bot - INFO - Order placement completed successfully
+2026-04-15 11:21:29 - trading_bot - INFO - ============================================================
+2026-04-15 11:21:36 - trading_bot - INFO - ============================================================
+2026-04-15 11:21:36 - trading_bot - INFO - Trading Bot Started
+2026-04-15 11:21:36 - trading_bot - INFO - ============================================================
+2026-04-15 11:21:36 - trading_bot - INFO - API credentials loaded from .env
+2026-04-15 11:21:37 - trading_bot - INFO - Binance Futures client initialized (testnet=True)
+2026-04-15 11:21:37 - trading_bot - INFO - Creating LIMIT order - Symbol: ETHUSDT, Side: SELL, Qty: 1.0, Price: 2500.0
+2026-04-15 11:21:38 - trading_bot - INFO - Order created successfully - Response: {'orderId': 8644595996, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJa6b0a53672e5d3ae5a3283', 'price': '2500.00', 'avgPrice': '0.00', 'origQty': '1.000', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776232297180}
+2026-04-15 11:21:38 - trading_bot - INFO - Order placement completed successfully
+2026-04-15 11:21:38 - trading_bot - INFO - ============================================================
+2026-04-15 11:21:44 - trading_bot - INFO - ============================================================
+2026-04-15 11:21:44 - trading_bot - INFO - Trading Bot Started
+2026-04-15 11:21:44 - trading_bot - INFO - ============================================================
+2026-04-15 11:21:44 - trading_bot - INFO - API credentials loaded from .env
+2026-04-15 11:21:45 - trading_bot - INFO - Binance Futures client initialized (testnet=True)
+2026-04-15 11:21:45 - trading_bot - INFO - Creating LIMIT order - Symbol: BNBUSDT, Side: BUY, Qty: 0.5, Price: 500.0
+2026-04-15 11:21:46 - trading_bot - INFO - Order created successfully - Response: {'orderId': 1338600945, 'symbol': 'BNBUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ988561724147c2f6df5517', 'price': '500.000', 'avgPrice': '0.00', 'origQty': '0.50', 'executedQty': '0.00', 'cumQty': '0.00', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.000', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776232305333}
+2026-04-15 11:21:46 - trading_bot - INFO - Order placement completed successfully
+2026-04-15 11:21:46 - trading_bot - INFO - ============================================================
+2026-04-15 11:22:34 - trading_bot - INFO - ============================================================
+2026-04-15 11:22:34 - trading_bot - INFO - Trading Bot Started
+2026-04-15 11:22:34 - trading_bot - INFO - ============================================================
+2026-04-15 11:22:34 - trading_bot - INFO - API credentials loaded from .env
+2026-04-15 11:22:35 - trading_bot - INFO - Binance Futures client initialized (testnet=True)
+2026-04-15 11:22:35 - trading_bot - INFO - Creating MARKET order - Symbol: BTCUSDT, Side: BUY, Qty: 0.005, Price: None
+2026-04-15 11:22:37 - trading_bot - INFO - Order created successfully - Response: {'orderId': 13036352733, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJdd59ae1df293e52115f141', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0050', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776232356100}
+2026-04-15 11:22:37 - trading_bot - INFO - Order placement completed successfully
+2026-04-15 11:22:37 - trading_bot - INFO - ============================================================
